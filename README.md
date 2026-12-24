@@ -134,7 +134,7 @@ Matatu and bus journey planner for Nairobi. Plans full door-to-door trips: stage
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Google Play](https://img.shields.io/badge/Google%20Play)
+![Google Play](https://img.shields.io/badge/Google%20Play-Live-brightgreen?style=flat-square&logo=googleplay&logoColor=white)
 
 [Google Play](https://play.google.com/store/apps/details?id=com.kinyuanexus.patamat)
 [About Patamat](https://patamat-prod.web.app/)
